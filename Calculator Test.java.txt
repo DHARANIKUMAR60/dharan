@@ -1,0 +1,9 @@
+Calculator Test.java:
+import org.junit.Test;
+import static org.junit.Assert.assertEquals;
+public class calculator Test{
+  Calculator calc=new  calculator();
+@Test public void test Addition(){assert Equals (15,calc.add(10,5));}
+@Test public void test subtraction(){assert Equals(5,calc.subtract(10,5);}
+@Test public void test multipiction(){assert Equals (50,calc.multiply(10,5));}
+@Test public void test division(){assert Equals(2,calc.divide(10,5);}}

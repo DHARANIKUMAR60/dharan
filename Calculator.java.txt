@@ -1,0 +1,23 @@
+Calculator.java:
+  public class calculator{
+  public int add(int a ,int b){return a+b;}
+  public int subtract(int a ,int b){return a-b;}
+  public int multiply(int a ,int b){return a*b;}
+  public int divide(int a ,int b){if (b==0)throw new arithmetic exception("cannot divide by zero"):return (a/b);}
+  public static void main(String[]args){
+    Calculator calc=new calculator();
+  System.out.println("addition:"+calc.add(10,5));
+  System.out.println("subtaction:"+calc.sub(10,5));
+  System.out.println("multiplication:"+calc.multiply(10,5));
+  System.out.println("division:"+calc.divide(10,5));
+}}
+  
+
+
+  
+
+  
+
+  
+  
+  
